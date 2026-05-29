@@ -1,0 +1,6 @@
+{
+  "name": "AI Chat",
+  "description": "An elegant AI Chat companion powered by Gemini, featuring persistent conversations and premium interactive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
